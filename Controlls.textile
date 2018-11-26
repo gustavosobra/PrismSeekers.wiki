@@ -1,0 +1,23 @@
+<h3>Keyboard</h3>
+**Umbra**
+Movement - Left and right arrow
+Jump - Up arrow
+Action - Down arrow
+Change skill - Comma
+Use skill - Point
+<br>
+**Lux**
+
+Movement - A and D
+Jump - W
+Action - S
+Change skill - Q
+Use skill - space
+
+<h3>Controller</h3>
+Movement - Left Joystick
+Jump - X
+Action - O
+Change skill - L1 and R1
+Use skill - R2
+
