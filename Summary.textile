@@ -1,4 +1,4 @@
-*Summary*
+
 
 Prism Seekers is a 2D Coop Puzzle-Platform in a side view perspective.
 In this game, the world is divided into two kingdoms, the Kingdom of Light 
