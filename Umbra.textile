@@ -1,6 +1,6 @@
 <h3>**Umbra** – Kingdom of Darkness</h3>
 
-**Basic Ability’s**
+**Basic Abilities**
 * Movement
 * Jump
 * Can move objects
