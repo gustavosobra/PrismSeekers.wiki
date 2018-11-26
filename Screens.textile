@@ -1,0 +1,14 @@
+<h3> Main Menu </h3>
+* New Game – Start a new game
+* Load Game – Start a previous saved game
+* Options – Change the option in game, like brightness, sound, etc…
+* Credits – Shows who worked in the game 
+* Exit – Exit the game
+
+The game screen will be cleaned without HUD or any other type of indicator. The only visual support will be the use of each skill, will make the body change of the character
+
+<h3> Pause Menu </h3>
+* Resume – Return to game
+* Return to main menu – Return to main menu where you can find the credits screen or exit the game
+* Options  
+
