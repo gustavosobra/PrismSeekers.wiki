@@ -1,4 +1,4 @@
-*Style Attributes*
+
 
 We will be using only shades of white, black and gray during the gameplay. Once the levels are complete, the world gains its colors, but the player won’t experience through gameplay this version of the world.
 The graphic style used will be pixel art without outlines.
