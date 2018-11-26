@@ -9,3 +9,22 @@
 * "Screens":https://github.com/gustavosobra/PrismSeekers/wiki/Screens
 * "Controlls":https://github.com/gustavosobra/PrismSeekers/wiki/Controlls
 * "Mechanics":https://github.com/gustavosobra/PrismSeekers/wiki/Mechanics
+
+<h4> Level Design </h4>
+* Themes
+** Cavern
+** Florest
+** Swamp
+** Desert
+** Abandoned Factory
+** Mountain
+* Game Flow
+
+<h4> Graphics </h4>
+* "Style Attributes":https://github.com/gustavosobra/PrismSeekers/wiki/Style-Attributes
+* "Graphics Needed":https://github.com/gustavosobra/PrismSeekers/wiki/Graphics-Needed
+
+<h4> Sounds/Music </h4>
+* "Style Attributes":https://github.com/gustavosobra/PrismSeekers/wiki/Style-Attributes-sounds
+* "Sounds Needed":https://github.com/gustavosobra/PrismSeekers/wiki/Sounds-Needed
+* "Music Needed":https://github.com/gustavosobra/PrismSeekers/wiki/Music-Needed 
