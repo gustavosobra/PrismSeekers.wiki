@@ -1,0 +1,26 @@
+*Graphics Needed*
+
+* Characters
+** Lux - Human Feminine Structure
+** Umbra - Human Masculine Structure
+** Bat - Darkness Creature
+** Demon - Darkness Creature
+** Pegasus - Light Creature
+** White Dove - Light Creature
+** Wolf - Neutral Creature
+** Eagle - Neutral Creature
+
+* Blocks
+** Ground
+** Rocks
+
+* Ambient
+** Trees
+** Grass
+** Water - can be used to shoot through to create a rainbow projectile and to fill a space with water to make boxes.
+** Machines - can be powered with light and turned off with absence of light.
+** Boxes - Can be pushed by Umbra to reach a higher platform
+** Ropes - Can be shot by Lux to make the rope drop an object.
+** Mirrors - Can be shot at to ricochet Lux’s projectile
+
+
