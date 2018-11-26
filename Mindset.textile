@@ -1,4 +1,4 @@
-*Mindset*
+
 
 The general idea of our game is a mixture of adventures and puzzles,
 between exploration and the elimination of enemies. Try to balance these
