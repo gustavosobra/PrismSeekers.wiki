@@ -11,7 +11,7 @@
 * "Mechanics":https://github.com/gustavosobra/PrismSeekers/wiki/Mechanics
 
 <h4> Level Design </h4>
-* Themes
+* "Themes":https://github.com/gustavosobra/PrismSeekers/wiki/Themes
 ** Cavern
 ** Florest
 ** Swamp
