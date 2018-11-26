@@ -1,5 +1,6 @@
-Game Design
+<h4>Game Design</h4>
 * "Summary":https://github.com/gustavosobra/PrismSeekers/wiki/Summary
 * "Gameplay":https://github.com/gustavosobra/PrismSeekers/wiki/Gameplay
-*  "Lux":https://github.com/gustavosobra/PrismSeekers/wiki/Lux
+** "Lux":https://github.com/gustavosobra/PrismSeekers/wiki/Lux
+** "Umbra":https://github.com/gustavosobra/PrismSeekers/wiki/Umbra
 * "Mindset":https://github.com/gustavosobra/PrismSeekers/wiki/Mindset
