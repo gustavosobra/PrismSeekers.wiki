@@ -1,2 +1,2 @@
 "Summary":https://github.com/gustavosobra/PrismSeekers/wiki/Prism-Seekers
-"Gameplay":https://github.com/gustavosobra/PrismSeekers/wiki/Prism-Seekers
+"Gameplay":https://github.com/gustavosobra/PrismSeekers/wiki/Gameplay
