@@ -1,4 +1,4 @@
-**Mechanics**
+
 
 In their way they will have encounters with creatures from both kingdoms, only Lux can destroy darkness creatures, and only Umbra can damage light enemies. There will also exist neutral enemies that both players can kill. They die in one hit from enemies and become a ghost that the other player can rescue if he goes and gets him. If both players die, the level starts from the beginning.
 
