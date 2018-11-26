@@ -1,0 +1,31 @@
+*Sounds Needed*
+
+* Effects - Menus
+** Click one button sound
+** Hovering over a button sound
+
+
+* Effects - In game
+** Characters footsteps
+** Lux’s projectile
+** Lux’s projectile hitting wall
+** Lux’s projectile hitting enemy
+** Lux’s projectile hitting mirror
+** Lux’s projectile hitting ropes
+** Lux’s projectile hitting water
+** Umbra’s claw
+** Umbra’s claw hitting enemy
+** Characters jump
+** Characters falling on the ground
+** Levers
+** Boxes being dragged
+** Mirrors being moved
+** Water falling
+** Characters falling on water
+** Characters moving on water
+** Box hitting the ground
+** Lux leaving teleport decoy
+** Lux teleporting back
+** Lux shapeshifting
+** Umbra black hole
+** Umbra breaking a wall
