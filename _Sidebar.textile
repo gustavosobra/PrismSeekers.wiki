@@ -1,4 +1,4 @@
-Game Design
+__Game Design__
 * "Summary":https://github.com/gustavosobra/PrismSeekers/wiki/Summary
 * "Gameplay":https://github.com/gustavosobra/PrismSeekers/wiki/Gameplay
 * "Mindset":https://github.com/gustavosobra/PrismSeekers/wiki/Mindset
