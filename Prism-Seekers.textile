@@ -1,5 +1,3 @@
-##Summary
-
 *Summary*
 
 Prism Seekers is a 2D Coop Puzzle-Platform in a side view perspective.
