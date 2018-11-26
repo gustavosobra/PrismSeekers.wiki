@@ -1,0 +1,11 @@
+*Summary*
+
+Prism Seekers is a 2D Coop Puzzle-Platform in a side view perspective.
+In this game, the world is divided into two kingdoms, the Kingdom of Light 
+and the Kingdom of Darkness. Both live peacefully and there is no contact
+between these two kingdoms. But they live in a world in shades of whites,
+blacks and grays, where the color has long vanished.
+One warrior from each kingdom can escape to go to the search for the
+prisms throughout the world in search of the colors. There will be enemies
+and obstacles on your way but they will do everything to reach the last
+great prism and return the color to the planet.
