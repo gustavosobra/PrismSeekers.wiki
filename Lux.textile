@@ -1,10 +1,12 @@
-*Lux* – Kingdom of Light
+**Lux** – Kingdom of Light
 
 Basic Ability’s
 * Movement
 * Jump
-* Jump higher when it&#39;s on top of Umbra
+* Jump higher when on top of Umbra
+
 Skills
+
 * Light Beams – Ranged Combat
 * Shapeshift – Can pass through narrow places
 * Teleport – Can back to a decoy she places
