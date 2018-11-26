@@ -1,1 +1,1 @@
-Welcome to the PrismSeekers wiki!
+# Welcome to the PrismSeekers wiki!
