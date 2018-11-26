@@ -21,3 +21,4 @@ Action - O
 Change skill - L1 and R1
 Use skill - R2
 
+!https://cdn.discordapp.com/attachments/499601173032992768/511531882031218710/Controller_Setting.png!
