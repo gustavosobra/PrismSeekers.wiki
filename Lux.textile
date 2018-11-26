@@ -1,6 +1,6 @@
 <h3>**Lux** – Kingdom of Light</h3>
 
-**Basic Ability’s**
+**Basic Abilities**
 * Movement
 * Jump
 * Jump higher when on top of Umbra
