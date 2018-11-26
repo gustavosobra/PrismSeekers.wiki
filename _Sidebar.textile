@@ -12,7 +12,7 @@
 
 <h4> Level Design </h4>
 * "Themes":https://github.com/gustavosobra/PrismSeekers/wiki/Themes
-** Cavern
+** "Cavern":https://github.com/gustavosobra/PrismSeekers/wiki/Cavern
 ** Florest
 ** Swamp
 ** Desert
