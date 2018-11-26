@@ -7,3 +7,5 @@
 
 <h4> Technical </h4>
 * "Screens":https://github.com/gustavosobra/PrismSeekers/wiki/Screens
+* "Controlls":https://github.com/gustavosobra/PrismSeekers/wiki/Controlls
+* "Mechanics":https://github.com/gustavosobra/PrismSeekers/wiki/Mechanics
