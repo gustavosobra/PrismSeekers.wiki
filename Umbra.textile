@@ -1,0 +1,15 @@
+<h3>**Umbra** – Kingdom of Darkness</h3>
+
+**Basic Ability’s**
+* Movement
+* Jump
+* Can move objects
+
+**Skills**
+* Dark Claw – Melee Combat
+* Wall Breaker – To break cracks in the walls or objects that can be broke
+* Black hole – Serve To absorb light in the scenario and other objects
+** Black hole Level 1: Umbra only create black holes next to your body 
+** Black hole Level 2: Umbra manages to create black entry holes wherever you want, and black exit holes will be scattered across the place
+** Black hole Level 3: Umbra manages to create black holes of entry and exit wherever you want
+ 
